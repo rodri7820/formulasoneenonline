@@ -1,0 +1,10 @@
+APEX GP 5 - Simulador de Formula COMPLETO (index.html + vercel.json)
+
+NOVEDADES: boxes 3D (12 garajes con rotulo, neumaticos, herramientas y pantallas), carril de boxes real con limitador,
+online mejorado: enlace de invitacion (?sala=CODIGO), lobby con ping, listo, chat y expulsar, interpolacion suave,
+IA que toma el coche de quien se desconecta, diagnostico claro de errores y servidor TURN opcional.
+
+CONTROLES: W acelerar | S frenar/marcha atras | A izq | D der | SHIFT derrapar | P boxes | R reaparecer/grua | C camara | M sonido | Esc pausa
+
+ACTUALIZAR EN VERCEL: arrastra la carpeta sobre el proyecto en el panel de Vercel (o vercel.com/drop), o sube index.html a tu repositorio de GitHub.
+IMPORTANTE: en Vercel > Settings > Deployment Protection desactiva "Vercel Authentication" para que tus amigos puedan abrir el enlace.
